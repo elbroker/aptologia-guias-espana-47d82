@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: España (518 estudios de Aptología)",
- "description": "518 estudios abiertos de vivienda en España (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Portugal (918 estudios de Aptología)",
+ "description": "918 estudios abiertos de vivienda en Portugal (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-espana-47d82"
  },
